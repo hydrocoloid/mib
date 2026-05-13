@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+  PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+  "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="memberMapper">
+
+    <!-- 회원가입 -->
+    <insert id="insertMember" parameterType="member">
+        INSERT INTO MIB_MEMBER
+            (MEMBER_NO, MEMBER_ID, MEMBER_PWD, MEMBER_NAME)
+        VALUES
+            (SEQ_MEMBER_NO.NEXTVAL, #{memberId}, #{memberPwd}, #{memberName})
+    </insert>
+
+    <!-- 로그인 -->
+    <select id="login" parameterType="member" resultType="member">
+        SELECT
+                MEMBER_NO
+            ,   MEMBER_ID
+            ,   MEMBER_NAME
+            ,   ENROLL_DATE
+        FROM
+                MIB_MEMBER
+        WHERE
+                MEMBER_ID  = #{memberId}
+        AND
+                MEMBER_PWD = #{memberPwd}
+    </select>
+
+</mapper>
