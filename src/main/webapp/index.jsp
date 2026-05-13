@@ -151,6 +151,19 @@
 </html>
 
 <!-- 
+		➡️코드를 수정하거나 새로운 파일을 만든 뒤에는 이 세 가지만 반복하세요.
+		
+		cd C:/260312/dynamic-workspace/00_MIBProject
+		
+		git add . 
+		
+		git commit -m "commit: 숙제(5/13까지) = 공지사항 목록 조회 구현 -> 화면, 테이블, 페이징 처리" 
+		
+		git push origin main 
+
+		
+		➡️새로운 레포짓 생성 시
+
 		# 1. 작업 디렉토리로 이동
 		cd C:/260312/dynamic-workspace/00_MIBProject
 		
@@ -173,14 +186,6 @@
 		git push -u origin main
 		
 				
-		➡️코드를 수정하거나 새로운 파일을 만든 뒤에는 이 세 가지만 반복하세요.
 		
-		cd C:/260312/dynamic-workspace/KhProject
-		
-		git add . 
-		
-		git commit -m "commit: 숙제(5/13까지) = 공지사항 목록 조회 구현 -> 화면, 테이블, 페이징 처리" 
-		
-		git push origin main 
 	 
 	  -->
